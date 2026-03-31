@@ -1,5 +1,5 @@
-@import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Monsieur+La+Doulaise&family=Inter:wght@200;300;400;900&display=swap');
+@import "tailwindcss";
 
 body {
   margin: 0;
